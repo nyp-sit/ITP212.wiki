@@ -1,5 +1,6 @@
 ### How to set up your development machine 
 It is always a good idea to remove the older version of your software before you start your new installation.  You will also need to have admin rights to install most of these software.  
+
 1. Download and install latest version of JDK 8 from [Oracle Java SE Development Kit 8 Downloads](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html).  By default, it gets installed to _c:\Program Files\Java\jdk1.8.0_xx_.
 1. Download and install latest version of Apache Tomcat 8 from [Apache Tomcat 8 Download](https://tomcat.apache.org/download-80.cgi).  By default, it gets installed to _c:\Program Files\Apache Software Foundation\Tomcat 8.0_.
 1. Skip this if you already have MySQL 5.5 and Connector/J installed.  If you have an old version of MySQL, uninstall it first.  Download and install latest version of MySQL 5.6 Community server from [MySQL Community Server](http://dev.mysql.com/downloads/mysql/). Choose Developer mode, and its ok if some of the dependencies check fails as you just need MySQL Server and Connector/J.  By default, your server will be installed to _c:\Program Files\MySQL_ and Connector/J can be found in _c:\Program Files (x86)\MySQL_. **Remember the root password that you have set for your database!**
